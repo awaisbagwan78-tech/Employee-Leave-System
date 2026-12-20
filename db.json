@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "hr-1",
+      "name": "HR Admin",
+      "email": "hr@company.com",
+      "role": "hr",
+      "passwordHash": "dcc0221d487613b810bc321a6ba20cdfe01f8baf74cb61f787d668d8a3e55c18"
+    },
+    {
+      "id": "emp-1",
+      "name": "Awais",
+      "email": "awais@example.com",
+      "role": "employee",
+      "passwordHash": "d3596335338dd8f7f280371b3c03446c50af0d16da212207e082b8b18df41b6f"
+    },
+    {
+      "name": "ruhi varma",
+      "email": "ruhi@gmail.com",
+      "role": "employee",
+      "passwordHash": "ebf348e22cc45de0aa5e0a7ccb318074e9e08a5c9beaf28b8a60e1a88455f816",
+      "id": "tLA3lA1P4Ts"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "1",
+      "name": "Awais",
+      "email": "awais@example.com",
+      "department": "developer",
+      "leaveType": "casual",
+      "fromDate": "2026-08-10",
+      "toDate": "2026-08-12",
+      "totalDays": 3,
+      "reason": "Family function",
+      "status": "Rejected",
+      "createdAt": "2026-12-17T10:00:00.000Z",
+      "repliedAt": null,
+      "autoRejected": true,
+      "autoRejectedAt": "2026-12-20T13:51:33.773Z"
+    },
+    {
+      "id": "UtCEfIBrIAY",
+      "name": "Awais Bagawan",
+      "email": "awais.bagawan@example.com",
+      "department": "hr",
+      "leaveType": "sick",
+      "fromDate": "2026-08-17",
+      "toDate": "2026-08-24",
+      "totalDays": 8,
+      "reason": "Medical rest",
+      "status": "Pending",
+      "createdAt": "2026-12-19T12:00:00.000Z",
+      "repliedAt": null,
+      "autoRejected": false
+    },
+    {
+      "id": "GPOGLAjkYPE",
+      "name": "qq",
+      "email": "qq@example.com",
+      "department": "testing",
+      "leaveType": "sick",
+      "fromDate": "2026-08-13",
+      "toDate": "2026-08-17",
+      "totalDays": 5,
+      "reason": "Fever",
+      "status": "Pending",
+      "createdAt": "2026-12-20T12:00:00.000Z",
+      "repliedAt": null,
+      "autoRejected": false
+    },
+    {
+      "name": "ruhi varma",
+      "email": "ruhi@gmail.com",
+      "department": "support",
+      "leaveType": "paid",
+      "fromDate": "2026-12-21",
+      "toDate": "2027-01-01",
+      "totalDays": 12,
+      "reason": "Aise hi emjoy",
+      "status": "Approved",
+      "createdAt": "2026-12-20T13:54:33.469Z",
+      "repliedAt": null,
+      "autoRejected": false,
+      "autoRejectedAt": null,
+      "id": "n0-GxX11pu8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
